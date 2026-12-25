@@ -1,5 +1,6 @@
 #pragma once
 #include <cstdint>
+#include <cmath>
 
 #include "datatypes.h"
 #include "directions.h"

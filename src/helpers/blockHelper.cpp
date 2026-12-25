@@ -139,7 +139,7 @@ void BlockToFace(Int3 &pos, int8_t &direction) {
 }
 
 uint8_t GetSignOrientation(float playerYaw) {
-	playerYaw = fmod(fmod(playerYaw, 360.0) + 360.0, 360.0);
+	playerYaw = std::fmod(std::fmod(playerYaw, 360.0) + 360.0, 360.0);
 	// Divide into 360/16th angles
 	const float angleSlice = 360.0f / 16.0f;
 
